@@ -1,6 +1,7 @@
 ## Maya Shortcuts
 - `Ctrl` + `spacebar` = full view
-- `w` = move object
-- `e` = rotate object
+- `click object` + `w` = move object
+- `click object` + `e` = rotate object
+- `click object` + `r` = scale object
 - `Ctrl` + `d` = duplicate/copy & paste
-- `Click view to fullscreen` + `spacebar` while in top/side/front view
+- `click view to fullscreen` + `spacebar` while in top/side/front view
