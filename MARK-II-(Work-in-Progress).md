@@ -3,3 +3,4 @@
 - `w` = move object
 - `e` = rotate object
 - `Ctrl` + `d` = duplicate/copy & paste
+- `Click view to fullscreen` + `spacebar` while in top/side/front view
